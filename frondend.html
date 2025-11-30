@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Tutor — Demo Frontend</title>
+  <style>
+    body { font-family: Arial; background:#f5f5f5; padding:20px; }
+    .card { background:white; padding:20px; border-radius:10px; margin-bottom:20px; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+    button { padding:10px 15px; border:none; border-radius:5px; cursor:pointer; margin-top:10px; }
+    .btn { background:#4f46e5; color:white; }
+    .btn-secondary { background:#e5e7eb; color:black; }
+    .question { border-bottom:1px solid #ddd; padding:10px 0; }
+    .flash { background:#eef2ff; padding:10px; margin-bottom:10px; border-radius:8px; }
+    .hidden { display:none; }
+  </style>
+</head>
+
+<body>
+  <h1>AI Tutor — Simple Demo</h1>
+
+  <div id="status"></div>
+
+  <!-- PRETEST -->
+  <div class="card">
+    <h2>Generate Pretest</h2>
+    <label>Chapter Name:</label><br>
+    <input id="chapter" value="force_and_pressure.txt" style="padding:8px; width:300px;"><br><br>
+
+    <label>Number of Questions:</label><br>
+    <input id="n" type="number" value="5" style="padding:8px; width:80px;"><br><br>
+
+    <button class="btn" onclick="generatePretest()">Generate Quiz</button>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz-card" class="card hidden">
+    <h2>Answer Quiz</h2>
+    <div id="quiz-container"></div>
+    <button class="btn" onclick="submitAnswers()">Submit Answers</button>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="results-card" class="card hidden">
+    <h2>Results</h2>
+    <div id="results"></div>
+    <h3>Weak Topics</h3>
+    <div id="weak-topics"></div>
+  </div>
+
+  <!-- EXPLANATION -->
+  <div id="explain-card" class="card hidden">
+    <h2>Explanation</h2>
+    <div id="explain"></div>
+  </div>
+
+  <!-- FLASHCARDS -->
+  <div id="flashcard-card" class="card hidden">
+    <h2>Flashcards</h2>
+    <div id="flashcards"></div>
+  </div>
+
+  <script>
+    const API = "http://localhost:8000";
+    let currentQuizId = null;
+    let quizList = [];
+
+    function show(id) { document.getElementById(id).classList.remove("hidden"); }
+    function hide(id) { document.getElementById(id).classList.add("hidden"); }
+    function setStatus(msg) { document.getElementById("status").innerHTML = "<b>" + msg + "</b>"; }
+
+    async function generatePretest() {
+      setStatus("Generating quiz...");
+      hide("quiz-card");
+      hide("results-card");
+      hide("explain-card");
+      hide("flashcard-card");
+
+      const chapter = document.getElementById("chapter").value;
+      const n = Number(document.getElementById("n").value);
+
+      const res = await fetch(API + "/pretest", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({ student_id:"S1", chapter_file:chapter, n_questions:n })
+      });
+      const data = await res.json();
+      currentQuizId = data.quiz_id;
+      quizList = data.quiz || [];
+
+      const container = document.getElementById("quiz-container");
+      container.innerHTML = "";
+
+      quizList.forEach(q => {
+        const div = document.createElement("div");
+        div.className = "question";
+        div.innerHTML = `
+          <b>${q.id}. ${q.question}</b><br>
+          ${q.choices.map((c, idx)=>
+            `<label><input type='radio' name='${q.id}' value='${["A","B","C","D"][idx]}'/> 
+            ${["A","B","C","D"][idx]}. ${c}</label><br>`
+          ).join("")}
+        `;
+        container.appendChild(div);
+      });
+
+      show("quiz-card");
+      setStatus("Quiz generated.");
+    }
+
+    async function submitAnswers() {
+      setStatus("Scoring...");
+      let answers = {};
+      quizList.forEach(q=>{
+        const chosen = document.querySelector(`input[name='${q.id}']:checked`);
+        answers[q.id] = chosen ? chosen.value : "";
+      });
+
+      const res = await fetch(API + "/submit_answers", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({ student_id:"S1", quiz_id:currentQuizId, answers })
+      });
+      const data = await res.json();
+
+      const results = document.getElementById("results");
+      results.innerHTML = `<b>Score: ${data.score} / ${data.total}</b><br><br>` +
+        data.details.map(d=>`
+          <div class='flash'>
+            <b>${d.id}:</b> ${d.question}<br>
+            Your answer: ${d.user_answer || "-"}<br>
+            Correct: ${d.correct_answer}<br>
+          </div>
+        `).join("");
+
+      const weakDiv = document.getElementById("weak-topics");
+      weakDiv.innerHTML = "";
+      data.weak_topics.forEach(topic=>{
+        const btnExplain = `<button class='btn-secondary' onclick='doExplain("${topic}")'>Explain</button>`;
+        const btnFlash = `<button class='btn-secondary' onclick='doFlashcards("${topic}")'>Flashcards</button>`;
+        weakDiv.innerHTML += `<div class='flash'><b>${topic}</b><br>${btnExplain} ${btnFlash}</div>`;
+      });
+
+      show("results-card");
+      hide("quiz-card");
+      setStatus("Scoring complete.");
+    }
+
+    async function doExplain(topic) {
+      setStatus("Explaining...");
+      const res = await fetch(API + "/explain", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({ topic, student_level:"class_8" })
+      });
+      const data = await res.json();
+
+      const div = document.getElementById("explain");
+      div.innerHTML = data.micro_lesson.map(p=>`<div class='flash'>• ${p}</div>`).join("");
+
+      show("explain-card");
+      setStatus("Done.");
+    }
+
+    async function doFlashcards(topic) {
+      setStatus("Generating flashcards...");
+      const res = await fetch(API + "/flashcards", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({ topic, n:3 })
+      });
+      const data = await res.json();
+
+      const div = document.getElementById("flashcards");
+      div.innerHTML = data.cards.map(c=>`
+        <div class='flash'>
+          <b>${c.front}</b><br>${c.back}
+        </div>
+      `).join("");
+
+      show("flashcard-card");
+      setStatus("Done.");
+    }
+  </script>
+</body>
+</html>

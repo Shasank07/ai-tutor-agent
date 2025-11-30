@@ -1,0 +1,1830 @@
+{
+  "ad43b8f9-1726-4c24-9309-89c7aae416f2": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "Which action can be replaced by a force?",
+        "choices": [
+          "A. Kicking a ball",
+          "B. Shaking hands with someone",
+          "C. Talking to friends",
+          "D. Watching TV"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q2",
+        "question": "In which case does the direction of motion not change?",
+        "choices": [
+          "A. A car moving on a flat road without any force acting on it.",
+          "B. An object sliding down an inclined plane without friction.",
+          "C. A ball rolling in a straight line on a smooth surface.",
+          "D. Water flowing freely down a drain"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "Can a force be smaller than or equal to another?",
+        "choices": [
+          "A. Larger",
+          "B. Smaller",
+          "C. Equal",
+          "D. None of these"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q4",
+        "question": "How is the magnitude of a force usually expressed?",
+        "choices": [
+          "A. By its weight",
+          "B. In units like meters or kilograms",
+          "C. As its distance from Earth",
+          "D. Using symbols like F"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q5",
+        "question": "What can the direction of a force tell us about an object?",
+        "choices": [
+          "A. How fast it is moving",
+          "B. The strength of its movement",
+          "C. Its mass",
+          "D. None of these"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "8232df9a-b9b7-4700-81ea-db4b0fd6ed0f": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What do we say if two objects interact and there is a change in their state of motion?",
+        "choices": [
+          "A. Motion",
+          "B. Change",
+          "C. State",
+          "D. Movement"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q2",
+        "question": "In what way can an object be said to have a force acting on it?",
+        "choices": [
+          "A. It moves faster or slower",
+          "B. Its path changes",
+          "C. It is pulled by another object",
+          "D. It touches other objects"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What do we call the action of one object on another that results in a change of motion?",
+        "choices": [
+          "A. Force",
+          "B. Pressure",
+          "C. Gravity",
+          "D. Resistance"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is the magnitude of force, and how should it be specified?",
+        "choices": [
+          "A. It can be specified by its weight",
+          "B. It is measured in units like newtons or kilograms",
+          "C. It is always equal to one another",
+          "D. It is less than pressure"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "In which situation does a force have the greatest impact on an object's motion?",
+        "choices": [
+          "A. Pulling with no friction",
+          "B. Pushing while rolling",
+          "C. Kicking at rest",
+          "D. Applying a force in opposite directions"
+        ],
+        "answer": "C"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "055784b7-39b6-4313-9d5a-a7b26eaa51f2": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "In Class VII, you learned how by a batsman?",
+        "choices": [
+          "A. Batsman",
+          "B. Bowling",
+          "C. Stumping",
+          "D. Wicket"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What can decide whether an object is moving faster or slower or its direction?",
+        "choices": [
+          "A. Mass",
+          "B. Speed",
+          "C. Weight",
+          "D. Acceleration"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q3",
+        "question": "When a force comes into play, what must two objects interact for it to result?",
+        "choices": [
+          "A. One object",
+          "B. Two forces",
+          "C. Same direction force",
+          "D. Different directions force"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "How do you decide who is pulling or pushing in Fig. 11.3 (b)?",
+        "choices": [
+          "A. Which team has more players",
+          "B. Who applied the larger force?",
+          "C. Who moved first",
+          "D. Direction of movement"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "In Activity 11.2, when both friends push a heavy box in opposite directions, what happens?",
+        "choices": [
+          "A. The box moves straight ahead",
+          "B. The box starts moving to the left or right depending on which friend pushed harder",
+          "C. The rope suddenly moves because of the forces",
+          "D. The box remains stationary"
+        ],
+        "answer": "B"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "5a1aed99-2f72-4c1a-98f5-4cf31aa9990a": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. It changes the state of motion of an object",
+          "B. It attracts objects towards each other",
+          "C. It makes something move faster or slower",
+          "D. It pushes or pulls two objects together"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "How can a force change the state of motion of an object?",
+        "choices": [
+          "A. Increase in distance moved per unit time",
+          "B. Decrease in distance moved per unit time",
+          "C. Change direction of movement",
+          "D. None of the above"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q3",
+        "question": "What do you think of a force acting on an object and not changing its motion?",
+        "choices": [
+          "A. It will definitely stop moving",
+          "B. No effect, as forces cancel each other out",
+          "C. The object may move in any direction due to the net force",
+          "D. The object will start vibrating"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q4",
+        "question": "What do you observe if two objects are pulled from opposite directions?",
+        "choices": [
+          "A. One pulls harder, one gets stopped",
+          "B. One moves faster than the other due to greater force",
+          "C. Both move in the direction of pull",
+          "D. Neither object changes its motion"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What is the strength of a force?",
+        "choices": [
+          "A. It can be measured with any tool available",
+          "B. Only by observing how much an object deforms",
+          "C. By comparing its effects on different objects",
+          "D. It cannot be determined without knowing both magnitude and direction"
+        ],
+        "answer": "D"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "a80d7030-4a19-45b1-93d5-c7ee40f20777": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What do we use to decide whether an object is moving faster or slower?",
+        "choices": [
+          "A. Mass",
+          "B. Time",
+          "C. Distance moved in unit time",
+          "D. Direction of motion"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q2",
+        "question": "What can a force change about bodies on which it is applied?",
+        "choices": [
+          "A. Shape",
+          "B. Weight",
+          "C. Temperature",
+          "D. Volume"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "If the two forces act in opposite directions, what is the net force acting on an object?",
+        "choices": [
+          "A. The larger force",
+          "B. The smaller force",
+          "C. Zero",
+          "D. Both forces"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q4",
+        "question": "What does it mean if two teams pull equally hard in a tug-of-war, but the rope doesn't move?",
+        "choices": [
+          "A. One team wins by applying more force",
+          "B. The rope is not strong enough to move under the forces applied",
+          "C. Both teams are pulling from opposite directions, and thus there's no net force",
+          "D. Neither team can pull the other"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q5",
+        "question": "What do we use to specify the direction in which a force acts?",
+        "choices": [
+          "A. A scale",
+          "B. A ruler",
+          "C. An arrow or a line with an arrowhead pointing towards it",
+          "D. All of these"
+        ],
+        "answer": "D"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "24d83a1d-7c2d-4ff6-a8ef-cb4fb70ae54a": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What do you do to make a football move?",
+        "choices": [
+          "A. Kick it",
+          "B. Throw it",
+          "C. Slide towards it",
+          "D. Roll it"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "How does kicking a ball change the direction of motion?",
+        "choices": [
+          "A. Makes no difference",
+          "B. Changes speed only",
+          "C. Changes both speed and direction",
+          "D. Only changes the surface"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q3",
+        "question": "What do we mean by force on a moving object?",
+        "choices": [
+          "A. The action of pushing an object forward",
+          "B. The force that stops an object in motion without changing its speed",
+          "C. The effect of an applied force on the direction and speed of motion",
+          "D. None of these"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q4",
+        "question": "Can you describe two situations where a pull is involved?",
+        "choices": [
+          "A. Option 1",
+          "B. Option 2",
+          "C. Option 3",
+          "D. Option 4"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "In Activity 11.2 when both friends push an object in the same direction, which one wins?",
+        "choices": [
+          "A. The friend applying less force",
+          "B. The team with smaller forces",
+          "C. Both teams win equally",
+          "D. The friend pushing harder"
+        ],
+        "answer": "D"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "6b806168-3355-4ef8-a191-6c31963ad4ae": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. A push or a pull",
+          "B. An interaction between two objects",
+          "C. The strength of an object",
+          "D. Something that moves an object"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "Can you move the car from Fig. 11.3 (a)?",
+        "choices": [
+          "A. Option 1",
+          "B. Option 2",
+          "C. Option 3",
+          "D. Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "In Activity 11.2 when both of you were pushing the heavy box from opposite directions?",
+        "choices": [
+          "A. Option 1",
+          "B. Option 2",
+          "C. Option 3",
+          "D. Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "How do we specify the direction of a force?",
+        "choices": [
+          "A. By writing it on paper",
+          "B. By looking at the weather conditions",
+          "C. By naming its effect directly",
+          "D. Using arrows to indicate its direction"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q5",
+        "question": "If two forces act in the same direction, what happens?",
+        "choices": [
+          "A. Option 1",
+          "B. Option 2",
+          "C. Option 3",
+          "D. Option 4"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "5b3c88d9-c349-42df-915e-9e41227b8f33": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What does an action involve in each case as a push and/or pull?",
+        "choices": [
+          "A. Moving a book",
+          "B. Opening or shutting a door",
+          "C. Drawing a bucket of water from a well",
+          "D. A football player taking a penalty kick"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q2",
+        "question": "In what situations can you identify an action as a push?",
+        "choices": [
+          "A. Opening or shutting a door",
+          "B. Drawing a bucket of water from a well",
+          "C. A football player taking a penalty kick",
+          "D. A hockey player flicking a ball"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q3",
+        "question": "Does it matter if the force comes into play?",
+        "choices": [
+          "A. It is true that an interaction of two objects results in a force between them.",
+          "B. Forces are not needed for motion due to their interactions.",
+          "C. Forces always make one object move, regardless of others.",
+          "D. A pull or push could have different strengths and directions."
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "If two forces act in the same direction on an object, what does it mean?",
+        "choices": [
+          "A. The net force is zero.",
+          "B. It means only one of the forces has a larger magnitude.",
+          "C. It indicates that either both or none will move.",
+          "D. Both forces add to produce a stronger effect than each individually."
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q5",
+        "question": "How does an equal and opposite force affect the direction of motion?",
+        "choices": [
+          "A. Option 1",
+          "B. Option 2",
+          "C. Option 3",
+          "D. Option 4"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "ccde743c-c63b-43ea-b9b6-40ca7b6a0080": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What does it mean to say that an object is moving faster?",
+        "choices": [
+          "A. It has more momentum",
+          "B. It travels a longer distance in the same time",
+          "C. It has greater velocity",
+          "D. It has lower speed"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q2",
+        "question": "What happens to an object when it is given more force?",
+        "choices": [
+          "A. It stops moving",
+          "B. Its direction changes",
+          "C. It moves in a circle",
+          "D. Its speed increases"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q3",
+        "question": "How can an object be moved if both people apply equal force?",
+        "choices": [
+          "A. The object remains stationary",
+          "B. One person's action is ignored",
+          "C. The object moves in any direction",
+          "D. Both people push the object together"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q4",
+        "question": "What does it mean if two forces act on an object at right angles to each other?",
+        "choices": [
+          "A. They cancel each other out",
+          "B. The total force is the sum of their magnitudes divided by 2",
+          "C. One force reduces the effect of another",
+          "D. Their effects are independent of each other"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "Why does a rope not move when two people pull it equally hard?",
+        "choices": [
+          "A. Because one person's pull is weaker",
+          "B. It doesn't matter how the force is applied",
+          "C. The forces act in opposite directions",
+          "D. The rope is too weak to withstand the tension"
+        ],
+        "answer": "C"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "a559a89b-fccd-408a-9b00-54f028e7bb15": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. Magnetic pull between two magnets",
+          "B. A push or a pull on an object",
+          "C. The speed of a moving ball",
+          "D. The shape of a stretched rubber band"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q2",
+        "question": "What happens if the force is larger than the other?",
+        "choices": [
+          "A. The object moves faster",
+          "B. The direction changes",
+          "C. The object stops moving",
+          "D. The distance covered increases"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is pressure, and where can it be found?",
+        "choices": [
+          "A. In a riverbed due to water's force",
+          "B. On the surface of a soft pillow",
+          "C. Between two interacting objects",
+          "D. Inside a bottle filled with gas"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q4",
+        "question": "What is meant by 'normal force'? ",
+        "choices": [
+          "A. The frictional force between surfaces",
+          "B. The weight of an object pressing down on a surface",
+          "C. The force that pushes two objects apart",
+          "D. The gravitational force pulling an object towards the earth"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "What are the units for pressure?",
+        "choices": [
+          "A. Newtons per square meter (N/m\u00b2)",
+          "B. Kilograms per cubic centimeter (kg/cm\u00b3)",
+          "C. Joules per kilogram (J/kg)",
+          "D. Calories per second (cal/s)"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "8aae3a15-623d-4d0e-ae67-755ba2dc4ef6": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. A push or a pull on an object",
+          "B. The strength of gravity pulling objects towards each other",
+          "C. An interaction between two objects that results in the transfer of motion from one to another",
+          "D. Something that can be felt by touching an object"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q2",
+        "question": "What is a force?",
+        "choices": [
+          "A. The strength of gravity pulling objects towards each other",
+          "B. An interaction between two objects that results in the transfer of motion from one to another",
+          "C. Something that can be felt by touching an object",
+          "D. A push or pull on an object"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q3",
+        "question": "What is a force?",
+        "choices": [
+          "A. The strength of gravity pulling objects towards each other",
+          "B. An interaction between two objects that results in the transfer of motion from one to another",
+          "C. Something that can be felt by touching an object",
+          "D. A push or pull on an object"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q4",
+        "question": "What is a force?",
+        "choices": [
+          "A. The strength of gravity pulling objects towards each other",
+          "B. An interaction between two objects that results in the transfer of motion from one to another",
+          "C. Something that can be felt by touching an object",
+          "D. A push or pull on an object"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "What is a force?",
+        "choices": [
+          "A. The strength of gravity pulling objects towards each other",
+          "B. An interaction between two objects that results in the transfer of motion from one to another",
+          "C. Something that can be felt by touching an object",
+          "D. A push or pull on an object"
+        ],
+        "answer": "B"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "aa20a09e-e4dd-4ade-aae2-a97c79940da8": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is a force?",
+        "choices": [
+          "A. A push or pull by an object on another object.",
+          "B. The distance traveled in a given time.",
+          "C. The amount of work done to move an object from one place to another.",
+          "D. The change in the state of motion caused by an interaction between two objects."
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "In which situation can you say that a force has been applied on an object?",
+        "choices": [
+          "A. A book is placed on the table.",
+          "B. An athlete kicks a ball.",
+          "C. Water flows downhill.",
+          "D. The wind blows a leaf from the tree."
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q3",
+        "question": "What do you call an object that attracts another object, irrespective of whether they touch or not?",
+        "choices": [
+          "A. Magnet",
+          "B. Pusher",
+          "C. Puller",
+          "D. Repeller"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "How many objects are required to cause a force between them?",
+        "choices": [
+          "A. One object.",
+          "B. Two objects.",
+          "C. Three objects.",
+          "D. Four or more objects."
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "What happens when two teams pull a heavy box equally hard in opposite directions?",
+        "choices": [
+          "A. The rope moves to one side",
+          "B. Both teams win and the game is tied.",
+          "C. The rope does not move because the forces cancel each other out.",
+          "D. Neither team can move the box, so it stays as it was."
+        ],
+        "answer": "C"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "9240542a-5de8-4a54-beb2-43fe0a611dc9": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. Something which attracts two magnets together",
+          "B. A push or a pull on an object",
+          "C. The strength of an object when it moves in a straight line",
+          "D. Both the action and reaction forces"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q2",
+        "question": "Can two objects move without interacting?",
+        "choices": [
+          "A. No, because if one object is moving, there must be another force acting on it",
+          "B. Yes, because the presence of a force always changes an object's state of motion",
+          "C. No, because interaction requires at least two objects",
+          "D. Yes, because forces can cause an object to move"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q3",
+        "question": "What happens if you try to push a stationary cart with equal force from both sides?",
+        "choices": [
+          "A. The cart moves in the direction of the applied forces",
+          "B. The cart remains stationary as both forces cancel each other out",
+          "C. The cart turns because of the applied forces",
+          "D. The cart slides sideways due to friction"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q4",
+        "question": "If you apply a force on an object, does it move faster or slower?",
+        "choices": [
+          "A. It moves slower if the force is larger",
+          "B. It moves faster if the force is larger",
+          "C. The speed depends on other factors not related to force",
+          "D. Force has no effect on the speed of motion"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "What happens when a ball is kicked?",
+        "choices": [
+          "A. It moves in the direction it was thrown",
+          "B. It stops moving entirely because the force disappears",
+          "C. The direction of motion changes due to an applied force",
+          "D. The ball's speed increases proportionally with force"
+        ],
+        "answer": "C"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "69177820-a626-4706-a0d1-d2f1ab05b24f": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What do you do to make a football move?",
+        "choices": [
+          "A. kicking",
+          "B. flicking",
+          "C. lifting",
+          "D. flying"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "How can a goalkeeper stop a ball?",
+        "choices": [
+          "A. kicking",
+          "B. flicking",
+          "C. pushing",
+          "D. pulling"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q3",
+        "question": "In hockey, how do fielders change the direction of a ball hit by a player?",
+        "choices": [
+          "A. kicking",
+          "B. flicking",
+          "C. pushing",
+          "D. pulling"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q4",
+        "question": "What term is used to describe the action of an object being pushed or pulled?",
+        "choices": [
+          "A. Pressure",
+          "B. Force",
+          "C. Acceleration",
+          "D. Velocity"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "In Activity 11.2, how did the net force acting on the heavy box change?",
+        "choices": [
+          "A. Increased",
+          "B. Decreased",
+          "C. Unchanged",
+          "D. Both increased and decreased"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "9695f88a-21ff-42b1-bb45-256c8928fc1b": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. ...",
+          "B. ...",
+          "C. ...",
+          "D. ..."
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q2",
+        "question": "How can you decide if an object moves faster or slower than another due to a force?",
+        "choices": [
+          "A. By measuring the distance moved in equal time intervals.",
+          "B. By observing changes in direction only.",
+          "C. By noticing any change in motion state of the objects.",
+          "D. None of these are correct."
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q3",
+        "question": "Can you replace 'force' with a term that describes certain actions without changing their meaning?",
+        "choices": [
+          "A. Kinetic energy",
+          "B. Potential energy",
+          "C. Momentum",
+          "D. Gravity"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is the difference between a pull and a push force based on your observations?",
+        "choices": [
+          "A. A pull can only occur when two people are pulling in opposite directions.",
+          "B. A pull can be weaker or stronger than a push, but both must act simultaneously to make an object move.",
+          "C. A push always results in the object moving faster, while a pull does not change its speed.",
+          "D. A push requires more force than a pull for the same effect on the object."
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "In Activity 11.2 when both friends were pushing the heavy box from opposite directions, what was the net result?",
+        "choices": [
+          "A. The rope moved in one direction.",
+          "B. Both friends' pulls canceled each other out.",
+          "C. The heavy box began to move towards the person who applied more force.",
+          "D. The heavy box stopped moving altogether."
+        ],
+        "answer": "C"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "2041f99e-c0bc-44e3-bbc4-a05e5dab50c6": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "How do you remember how a batsman hits a ball?",
+        "choices": [
+          "A. Gravity",
+          "B. Friction",
+          "C. Centripetal force",
+          "D. Momentum"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q2",
+        "question": "What can change an object's direction of motion?",
+        "choices": [
+          "A. Temperature increase",
+          "B. Mass decrease",
+          "C. Change in speed",
+          "D. Directional force"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q3",
+        "question": "Can you identify the pull or push involved in each action?",
+        "choices": [
+          "A. Option 1",
+          "B. Option 2",
+          "C. Option 3",
+          "D. Option 4"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q4",
+        "question": "What is the relationship between force and acceleration?",
+        "choices": [
+          "A. Force always causes motion",
+          "B. Acceleration increases with higher force",
+          "C. Forces cancel out on objects moving together",
+          "D. Force is independent of acceleration"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "Q5",
+        "question": "What happens if two teams pull equally hard in a tug-of-war?",
+        "choices": [
+          "A. The rope moves in the direction they are pulling",
+          "B. The rope does not move because of equal force",
+          "C. Both teams win, as there is no difference in their forces",
+          "D. One team pulls harder, leading to the rope's movement"
+        ],
+        "answer": "B"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "8f6445d5-f93d-4672-a3fd-cfdf1868e425": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "A. Something that stops a moving object",
+          "B. An action performed by an object",
+          "C. The pushing or pulling of two objects",
+          "D. The change in the state of motion"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "Q2",
+        "question": "Why does friction occur?",
+        "choices": [
+          "A. To slow down a moving object",
+          "B. To prevent movement between objects",
+          "C. To move an object faster",
+          "D. To make two objects stick together"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is pressure?",
+        "choices": [
+          "A. The force per unit area",
+          "B. The pushing or pulling of two objects",
+          "C. The change in the state of motion",
+          "D. Something that stops a moving object"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "How does the weight of an object affect its motion?",
+        "choices": [
+          "A. It decreases the speed of the object",
+          "B. It has no effect on motion",
+          "C. It increases the direction of motion",
+          "D. It causes a change in the state of motion"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "Q5",
+        "question": "What is an example of centripetal force?",
+        "choices": [
+          "A. The push against a wall",
+          "B. The pulling on a string",
+          "C. A person trying to balance on a merry-go-round",
+          "D. An object moving in a circle"
+        ],
+        "answer": "D"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "2295d607-081b-4de6-af51-68513ee71207": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "correct_answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "a925aed5-ab34-4ede-bb94-31668a854f01": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is described in: \"n Class VII, ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What is described in: \"Do you recall ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is described in: \"can decide whether ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is described in: \"moving faster than ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What is described in: \"the distance moved ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "db424a96-b4f4-4958-be97-f0d80c1a5cb3": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is described in: \"n Class VII, ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What is described in: \"Do you recall ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is described in: \"can decide whether ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is described in: \"moving faster than ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What is described in: \"the distance moved ...\"?",
+        "choices": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Option 4"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "4171b505-7aa6-49be-8e4e-b32ff074cb37": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "c6282ebf-6961-459d-8bee-5ef101e2394e": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "425cd215-9c21-4e09-b193-ad1514245678": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What is force?",
+        "choices": [
+          "Push or pull",
+          "Only push",
+          "Only pull",
+          "None"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "86ea97eb-8fdb-4685-b770-8a0dec9e95ac": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "FF PP\nOORRCCEE AANNDD RREESSSSUURREE\nI\nn Class VII, you have learnt how by a batsman?",
+        "choices": [
+          "True statement: FF PP\nOORRCCEE AANNDD RREESSSSUURREE\nI\nn Class VII, you have",
+          "Opposite/incorrect option",
+          "Related but wrong",
+          "Other distractor"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "In all these\nobjects move.",
+        "choices": [
+          "True statement: In all these\nobjects move.",
+          "Opposite/incorrect option",
+          "Related but wrong",
+          "Other distractor"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "Do you recall how we situations the ball is either made to\ncan decide whether an object is move faster or slower or its ",
+        "choices": [
+          "True statement: Do you recall how we situations the ball is either made to\nc",
+          "Opposite/incorrect option",
+          "Related but wrong",
+          "Other distractor"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What does of motion is changed.",
+        "choices": [
+          "True statement: What does of motion is changed.",
+          "Opposite/incorrect option",
+          "Related but wrong",
+          "Other distractor"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "the distance moved by an object in unit We often say that a force has been\ntime indicate?",
+        "choices": [
+          "True statement: the distance moved by an object in unit We often say that a ",
+          "Opposite/incorrect option",
+          "Related but wrong",
+          "Other distractor"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "009d46fd-efbd-45cb-8b68-26194cebe983": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What does this statement mean? \"FF PP\nOORRCCEE AANNDD RREESSSSUURREE\nI\nn Class VII, you have learnt how by a bat\"",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What does this statement mean? \"In all these\nobjects move\"",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What does this statement mean? \"Do you recall how we situations the ball is either made to\ncan decide whether an\"",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What does this statement mean? \"What does of motion is changed\"",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What does this statement mean? \"the distance moved by an object in unit We often say that a force has been\ntime \"",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "8e3130df-7842-4ba1-8181-3a1a73f798d9": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What does this statement mean? 'Take a wooden or a plastic\nstool'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What does this statement mean? 'Does the card get detached allowing the water to spill'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What does this statement mean? 'Does\nit mean that some force must be acting\nbetween the two magnets'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What does this statement mean? 'Again, bring the piece is at rest'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What does this statement mean? 'State the effect of the force in each case'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "10446963-22f3-4558-98a6-cc5ef1119531": {
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "What does this statement mean? 'You also know that a applied on a ball when it is kicked,\nmoving object like a ball rolling on the pushed, thrown or flicked'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q2",
+        "question": "What does this statement mean? 'What would why the speed of the tyre\nincreases whenever it is\nhappen if you let your palm hold\npushed'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q3",
+        "question": "What does this statement mean? '22\nFORCE AND PRESSURE 145\n2018-19'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q4",
+        "question": "What does this statement mean? 'Now fill the bottle with water'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "Q5",
+        "question": "What does this statement mean? 'Drill four holes all around or holes in pipes supplying\nnear the bottom of the bottle'",
+        "choices": [
+          "Correct interpretation",
+          "Incorrect option 1",
+          "Incorrect option 2",
+          "Incorrect option 3"
+        ],
+        "answer": "A"
+      }
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "457c4fc9-678b-42b1-9481-1d2da3f93533": {
+    "quiz": [
+      "c2d7e88f-9a8c-48bc-ae5e-39625c9d56b8",
+      [
+        {
+          "id": "Q1",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q2",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q3",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q4",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q5",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        }
+      ]
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "4bb4a402-2962-4f1e-9625-9c08d211259f": {
+    "quiz": [
+      "94022a31-a3da-47ee-b2d1-cd6d709130a0",
+      [
+        {
+          "id": "Q1",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q2",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q3",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q4",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q5",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        }
+      ]
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "740c097b-fcc2-4cf7-bbfa-b86bb76e9c97": {
+    "quiz": [
+      "49f67042-167d-4497-86e6-62c5594cd119",
+      [
+        {
+          "id": "Q1",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q2",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q3",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q4",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q5",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        }
+      ]
+    ],
+    "chapter": "force_and_pressure.txt"
+  },
+  "6b73ab39-8e52-4754-b489-80e116bbae61": {
+    "quiz": [
+      "c5e7ab79-39f0-4a44-a681-fcaf3c0a0751",
+      [
+        {
+          "id": "Q1",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q2",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q3",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q4",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "Q5",
+          "question": "What is force?",
+          "choices": [
+            "Push or pull",
+            "Only push",
+            "Only pull",
+            "None"
+          ],
+          "answer": "A"
+        }
+      ]
+    ],
+    "chapter": "force_and_pressure.txt"
+  }
+}

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "FP1",
+    "chapter": "force_and_pressure",
+    "question": "A moving ball on the ground slows down and stops because:",
+    "options": ["Gravity pulls it down", "No force acts on it", "Friction opposes its motion", "Air pushes it forward"],
+    "answer_index": 2
+  },
+  {
+    "id": "FP2",
+    "chapter": "force_and_pressure",
+    "question": "Which of the following actions is an example of a pull?",
+    "options": ["Kicking a ball", "Pushing a door", "Drawing water from a well", "Hitting a nail"],
+    "answer_index": 2
+  },
+  {
+    "id": "FP3",
+    "chapter": "force_and_pressure",
+    "question": "When a goalkeeper stops a ball, the force applied:",
+    "options": ["Changes only speed", "Changes speed and direction", "Does not affect motion", "Removes friction"],
+    "answer_index": 1
+  },
+  {
+    "id": "FP4",
+    "chapter": "force_and_pressure",
+    "question": "Force can:",
+    "options": ["Only change shape", "Only change speed", "Only change direction", "Change speed, direction, or shape"],
+    "answer_index": 3
+  },
+  {
+    "id": "FP5",
+    "chapter": "force_and_pressure",
+    "question": "The SI unit of force is:",
+    "options": ["Pascal", "Newton", "Joule", "Watt"],
+    "answer_index": 1
+  },
+  {
+    "id": "FP6",
+    "chapter": "force_and_pressure",
+    "question": "Pressure decreases when:",
+    "options": ["Area of contact increases", "Force increases", "Area decreases", "Object is rough"],
+    "answer_index": 0
+  },
+  {
+    "id": "FP7",
+    "chapter": "force_and_pressure",
+    "question": "A sharp knife cuts better because:",
+    "options": ["It has more force", "It has less pressure", "It decreases pressure by increasing area", "It increases pressure by reducing area"],
+    "answer_index": 3
+  },
+  {
+    "id": "FP8",
+    "chapter": "force_and_pressure",
+    "question": "Liquids exert pressure:",
+    "options": ["Only sideways", "Only upwards", "In all directions", "Only downwards"],
+    "answer_index": 2
+  },
+  {
+    "id": "FP9",
+    "chapter": "force_and_pressure",
+    "question": "Atmospheric pressure is:",
+    "options": ["Increasing with height", "Same at all heights", "Decreasing with height", "Unrelated to altitude"],
+    "answer_index": 2
+  },
+  {
+    "id": "FP10",
+    "chapter": "force_and_pressure",
+    "question": "Suction pads stick due to:",
+    "options": ["Friction", "Gravity", "Low pressure created inside the pad", "Magnetic force"],
+    "answer_index": 2
+  },
+  {
+    "id": "FR1",
+    "chapter": "friction",
+    "question": "Friction always:",
+    "options": ["Helps motion", "Opposes relative motion", "Increases speed", "Acts only on solids"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR2",
+    "chapter": "friction",
+    "question": "Why does a moving ball stop on its own?",
+    "options": ["Weight increases", "No force acts on it", "Friction acts between ball and ground", "Air pushes it backward"],
+    "answer_index": 2
+  },
+  {
+    "id": "FR3",
+    "chapter": "friction",
+    "question": "Friction depends on:",
+    "options": ["Mass only", "Roughness of surfaces", "Height only", "Temperature only"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR4",
+    "chapter": "friction",
+    "question": "A book wrapped with polythene moves further because:",
+    "options": ["Friction increases", "Friction decreases", "Mass increases", "Force increases"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR5",
+    "chapter": "friction",
+    "question": "Friction is useful in:",
+    "options": ["Slipping on the floor", "Walking", "Reducing grip", "Making surfaces smooth"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR6",
+    "chapter": "friction",
+    "question": "Which has the least friction?",
+    "options": ["Rough concrete", "Dry road", "Ice surface", "Carpet"],
+    "answer_index": 2
+  },
+  {
+    "id": "FR7",
+    "chapter": "friction",
+    "question": "Ball bearings reduce friction by:",
+    "options": ["Increasing area", "Allowing rolling instead of sliding", "Reducing mass", "Adding lubrication"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR8",
+    "chapter": "friction",
+    "question": "The force required to start motion is:",
+    "options": ["Rolling friction", "Static friction", "Kinetic friction", "Air resistance"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR9",
+    "chapter": "friction",
+    "question": "Why is it difficult to walk on a wet surface?",
+    "options": ["More grip", "Less friction", "More air", "No gravity"],
+    "answer_index": 1
+  },
+  {
+    "id": "FR10",
+    "chapter": "friction",
+    "question": "Which factor increases friction?",
+    "options": ["Lubrication", "Polishing", "Increasing roughness", "Using ball bearings"],
+    "answer_index": 2
+  },
+  {
+    "id": "SD1",
+    "chapter": "sound",
+    "question": "Sound is produced due to:",
+    "options": ["Electricity", "Vibrations", "Friction", "Light"],
+    "answer_index": 1
+  },
+  {
+    "id": "SD2",
+    "chapter": "sound",
+    "question": "When a bell stops vibrating:",
+    "options": ["Sound increases", "Sound stops", "Frequency increases", "Pitch becomes high"],
+    "answer_index": 1
+  },
+  {
+    "id": "SD3",
+    "chapter": "sound",
+    "question": "Which motion describes vibration?",
+    "options": ["Circular", "Linear", "To and fro", "Rotational"],
+    "answer_index": 2
+  },
+  {
+    "id": "SD4",
+    "chapter": "sound",
+    "question": "Sound travels fastest in:",
+    "options": ["Air", "Water", "Vacuum", "Steel"],
+    "answer_index": 3
+  },
+  {
+    "id": "SD5",
+    "chapter": "sound",
+    "question": "Humans can hear sounds in the range:",
+    "options": ["1–10 Hz", "20–20,000 Hz", "40,000–1,00,000 Hz", "Above 1 MHz"],
+    "answer_index": 1
+  },
+  {
+    "id": "SD6",
+    "chapter": "sound",
+    "question": "Loudness of sound depends on:",
+    "options": ["Amplitude", "Frequency", "Velocity", "Medium"],
+    "answer_index": 0
+  },
+  {
+    "id": "SD7",
+    "chapter": "sound",
+    "question": "Pitch of sound depends on:",
+    "options": ["Amplitude", "Frequency", "Speed", "Medium"],
+    "answer_index": 1
+  },
+  {
+    "id": "SD8",
+    "chapter": "sound",
+    "question": "Which instrument produces sound by vibrating air column?",
+    "options": ["Guitar", "Flute", "Tabla", "Bansuri"],
+    "answer_index": 1
+  },
+  {
+    "id": "SD9",
+    "chapter": "sound",
+    "question": "In which medium does sound NOT travel?",
+    "options": ["Solid", "Liquid", "Gas", "Vacuum"],
+    "answer_index": 3
+  },
+  {
+    "id": "SD10",
+    "chapter": "sound",
+    "question": "Shrill sound has:",
+    "options": ["Low pitch", "High pitch", "Low frequency", "Low amplitude"],
+    "answer_index": 1
+  }
+]
+

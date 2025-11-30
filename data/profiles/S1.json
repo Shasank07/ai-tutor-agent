@@ -1,0 +1,281 @@
+{
+  "student_id": "S1",
+  "topics": {
+    "collision": {
+      "p": 0.5294117647058822,
+      "last_updated": "2025-11-27T15:48:14.326336"
+    },
+    "force_pressure": {
+      "p": 0.059578260164265935,
+      "last_updated": "2025-11-27T17:38:48.314378"
+    },
+    "force": {
+      "p": 0.5294117647058822,
+      "last_updated": "2025-11-27T15:48:17.937330"
+    },
+    "technique": {
+      "p": 0.12328767123287666,
+      "last_updated": "2025-11-27T16:42:23.945523"
+    },
+    "kinematics": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T16:42:20.066814"
+    },
+    "force_and_acceleration": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T16:42:27.878672"
+    },
+    "transportation": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T16:42:45.981624"
+    },
+    "collaborative_effort": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T16:44:33.322522"
+    },
+    "batsman-strike-pattern": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T17:12:35.452755"
+    },
+    "forces": {
+      "p": 0.5294117647058822,
+      "last_updated": "2025-11-27T17:12:38.729183"
+    },
+    "force-vs-effect": {
+      "p": 0.5294117647058822,
+      "last_updated": "2025-11-27T17:12:42.120098"
+    },
+    "tie-result": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T17:12:45.682012"
+    },
+    "friction": {
+      "p": 0.030303030303030304,
+      "last_updated": "2025-11-27T17:38:44.569994"
+    },
+    "gravity": {
+      "p": 0.5294117647058822,
+      "last_updated": "2025-11-27T17:38:48.314378"
+    }
+  },
+  "history": [
+    {
+      "topic": "collision",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T15:48:14.326336"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T15:48:14.326336"
+    },
+    {
+      "topic": "force",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T15:48:17.937330"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": true,
+      "p_old": 0.5294117647058822,
+      "p_new": 0.8350515463917525,
+      "ts": "2025-11-27T15:48:17.937330"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": true,
+      "p_old": 0.8350515463917525,
+      "p_new": 0.9579500657030223,
+      "ts": "2025-11-27T15:48:17.937330"
+    },
+    {
+      "topic": "technique",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T16:42:16.417493"
+    },
+    {
+      "topic": "kinematics",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T16:42:20.066814"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": false,
+      "p_old": 0.9579500657030223,
+      "p_new": 0.7401015228426395,
+      "ts": "2025-11-27T16:42:20.066814"
+    },
+    {
+      "topic": "technique",
+      "correct": false,
+      "p_old": 0.5294117647058822,
+      "p_new": 0.12328767123287666,
+      "ts": "2025-11-27T16:42:23.945523"
+    },
+    {
+      "topic": "force_and_acceleration",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T16:42:27.878672"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": true,
+      "p_old": 0.7401015228426395,
+      "p_new": 0.9276120458080023,
+      "ts": "2025-11-27T16:42:40.236345"
+    },
+    {
+      "topic": "transportation",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T16:42:45.981624"
+    },
+    {
+      "topic": "collaborative_effort",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T16:44:33.322522"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": false,
+      "p_old": 0.9276120458080023,
+      "p_new": 0.6156516843389322,
+      "ts": "2025-11-27T16:44:33.322522"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": true,
+      "p_old": 0.6156516843389322,
+      "p_new": 0.8781695691616722,
+      "ts": "2025-11-27T16:44:33.322522"
+    },
+    {
+      "topic": "batsman-strike-pattern",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T17:12:35.452755"
+    },
+    {
+      "topic": "forces",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T17:12:38.729183"
+    },
+    {
+      "topic": "force-vs-effect",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T17:12:42.120098"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": false,
+      "p_old": 0.8781695691616722,
+      "p_new": 0.4739655656780512,
+      "ts": "2025-11-27T17:12:42.120098"
+    },
+    {
+      "topic": "tie-result",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T17:12:45.682012"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": true,
+      "p_old": 0.4739655656780512,
+      "p_new": 0.8021593538541886,
+      "ts": "2025-11-27T17:38:44.569994"
+    },
+    {
+      "topic": "friction",
+      "correct": false,
+      "p_old": 0.2,
+      "p_new": 0.030303030303030304,
+      "ts": "2025-11-27T17:38:44.569994"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": false,
+      "p_old": 0.8021593538541886,
+      "p_new": 0.336351444319903,
+      "ts": "2025-11-27T17:38:44.569994"
+    },
+    {
+      "topic": "gravity",
+      "correct": true,
+      "p_old": 0.2,
+      "p_new": 0.5294117647058822,
+      "ts": "2025-11-27T17:38:48.314378"
+    },
+    {
+      "topic": "force_pressure",
+      "correct": false,
+      "p_old": 0.336351444319903,
+      "p_new": 0.059578260164265935,
+      "ts": "2025-11-27T17:38:48.314378"
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    },
+    {
+      "topic": "force",
+      "correct": false
+    }
+  ],
+  "proficiency": {
+    "force": 0.00565
+  }
+}

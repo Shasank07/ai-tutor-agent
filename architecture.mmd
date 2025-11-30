@@ -1,0 +1,13 @@
+graph TD
+  User[Student / Teacher] -->|Pretest / Study| Orchestrator[FastAPI Orchestrator]
+  Orchestrator --> AssessmentAgent
+  Orchestrator --> TracerAgent
+  Orchestrator --> RemediationAgent
+  Orchestrator --> SchedulerAgent
+  Orchestrator --> ReportAgent
+  AssessmentAgent --> LLM[LLM Wrapper (Qwen/Gemini)]
+  RemediationAgent --> LLM
+  TopicExtractor --> LLM
+  TracerAgent --> DB[(Profiles DB - JSON files)]
+  SchedulerAgent --> DB
+  ReportAgent --> TeacherDashboard[Teacher Dashboard / CSV]

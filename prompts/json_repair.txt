@@ -1,0 +1,7 @@
+Your job is to FIX invalid JSON.
+
+Take the following text:
+{{BROKEN_JSON}}
+
+Return ONLY valid JSON.
+Do NOT add explanations.

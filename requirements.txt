@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pdfplumber
+PyPDF2
+openai           # if you plan to use OpenAI SDK (placeholder)
+requests
+numpy
+pandas
+scikit-learn     # for embeddings/similarity if needed
+python-dotenv
+redis            # optional if using redis sessions

@@ -1,0 +1,16 @@
+Produce EXACTLY {{N}} flashcards in the following STRICT JSON array format:
+
+[
+  {
+    "question": "<string>",
+    "options": ["<string>", "<string>", "<string>", "<string>"],
+    "answer_index": <0-3>,
+    "explanation": "<string>"
+  }
+]
+
+RULES:
+- No markdown.
+- No text outside JSON.
+- Simple words only (8th grade).
+- Focus on the topic: {{TOPIC_NAME}}
